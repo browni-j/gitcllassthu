@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+#navBlock {
+    width: 100%;
+    height: 64px;
+    background-color: #ffffff;
+}
+
+#navBlock>article {
+    width: 80%;
+    height: inherit;
+    margin: 0px auto;
+    display: flex;
+}
+
+.logoBlock {
+    flex-basis: 70%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.logoBlock>.searchBox>input {
+    margin-left: 25px;
+    width: 550px;
+    padding: 10px 30px;
+    border: 0.1px solid #ccc;
+    border-radius: 4px;
+}
+
+.logoBlock>.searchBox>input::placeholder {
+    color: #929292;
+}
+
+.logoBlock>.searchBox>i {
+    position: absolute;
+    top: 23px;
+    left: 150px;
+    color: #929292;
+}
+
+.menuLinks {
+    flex-basis: 30%;
+    height: inherit;
+}
+
+.menuLinks>ul {
+    height: inherit;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.menuLinks>ul>li {
+    margin-left: 30px;
+}
+
+.menuLinks>ul>li>a {
+    text-decoration: none;
+    background-color: #F84464;
+    color: #fff;
+    font-size: 14px;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.menuLinks>ul>li>i {
+    font-size: 24px;
+    color: #8b8b8b;
+}
+
+/* !second navbar starts */
+#streamingLinks {
+    width: 100%;
+    height: 40px;
+    background-color: #F5F5F5;
+    border-bottom: 1px solid #cccccca9;
+}
+
+#streamingLinks>article {
+    width: 80%;
+    height: inherit;
+    margin: 0px auto;
+    display: flex;
+}
+
+.streamingLists {
+    flex-basis: 60%;
+    height: inherit;
+}
+
+.streamingLists>ul {
+    height: inherit;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+}
+
+.streamingLists>ul>li>a {
+    text-decoration: none;
+    margin-right: 20px;
+    color: #333333;
+}
+
+.offerCards {
+    flex-basis: 40%;
+    height: inherit;
+}
+
+.offerCards>ul {
+    height: inherit;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.offerCards>ul>li>a {
+    text-decoration: none;
+    margin-left: 20px;
+    color: #333333;
+}
+
+/* !Movie Block starts */
+#moviesBlock {
+    width: 100%;
+    height: 550.09px;
+    background-color: #F5F5F5;
+}
+
+#moviesBlock>article {
+    width: 80%;
+    height: inherit;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.moviesAll {
+    flex-basis: 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.moviesAll>h1 {
+    font-size: 30px;
+}
+
+.moviesAll>p {
+    color: blue;
+    font-size: 18px;
+}
+
+.moviesAll>p>i {
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.descriptionBlock {
+    flex-basis: 92%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.descriptionBlock>.imgDesc {
+    width: 222px;
+    height: 90%;
+}
+
+.descriptionBlock>.imgDesc:first-child>img,
+.imgDesc:nth-child(2)>img,
+.imgDesc:nth-child(3)>img,
+.imgDesc:nth-child(4)>img,
+.imgDesc:nth-child(5)>img {
+    width: 100%;
+    height: 80%;
+    border-radius: 12px;
+}
+
+.descriptionBlock>.imgDesc:first-child h1,
+.imgDesc:nth-child(2) h1,
+.imgDesc:nth-child(3) h1,
+.imgDesc:nth-child(4) h1,
+.imgDesc:nth-child(5) h1 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+/* !footer block starts */
+#footerBlock{
+    width: 100%;
+    height: 40vh;
+    background-color: #333338;
+    color: #fff;
+}
+#footerBlock > article{
+    width: 95%;
+    height: inherit;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+.drawLine{
+    flex-basis: 40%;
+    height: inherit;
+    display: flex;
+    align-items: center;
+}
+.drawLine > .leftLine{
+    width: 900px;
+    height: 1px;
+    background-color: aliceblue;
+}
+.drawLine > .rightLine{
+width: 900px;
+height: 1px;
+background-color: aliceblue;
+}
+.socialMedias{
+    flex-basis: 60%;
+    height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.socialMedias > i{
+    font-size: 34px;
+    width: 60px;
+    height: 60px;
+    background-color: #fff;
+    margin: 0px 10px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #8b8b8b;
+    color: rgb(72, 72, 72);
+}
+.socialMedias > i:hover{
+    background-color: #fff;
+}
+
+.menuLinks > ul > li:first-child:hover .dropdownBlock{
+display: block;
+}
+.dropdownBlock{
+    width: 600px;
+    height: 400px;
+    background-color: #df2323;
+    display: none;
+    position: absolute;
+    top: 50px;
+    right: 0px;
+}
